@@ -1,0 +1,14 @@
+.ingredients-container {
+  display: flex;
+  flex-direction: column;
+}
+.middle {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 5px;
+}
+.name-description {
+  display: flex;
+  flex-direction: column;
+}

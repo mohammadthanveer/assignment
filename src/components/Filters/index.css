@@ -1,0 +1,17 @@
+.search-container {
+  display: flex;
+  flex-direction: row;
+  margin: 20px;
+}
+.search {
+  height: 60px;
+  width: 90%;
+  margin: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.459);
+  border-radius: 10px;
+}
+.search-icon {
+  margin-top: 30px;
+  height: 30px;
+  width: 30px;
+}

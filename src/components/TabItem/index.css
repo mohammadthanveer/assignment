@@ -1,0 +1,26 @@
+.tab-button {
+  height: 35px;
+  width: 100px;
+  background-color: transparent;
+  border: 1px solid #323f4b;
+  border-radius: 5px;
+  font-size: 15px;
+  color: black;
+  font-weight: 500;
+}
+.select {
+  height: 35px;
+  width: 100px;
+  background-color: yellow;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  color: black;
+  font-weight: 500;
+}
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
